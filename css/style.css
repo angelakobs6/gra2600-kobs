@@ -526,3 +526,40 @@ form button:hover {
 }
 
 }
+
+/* Allow accordion cards to shrink and expand */
+
+.card {
+  height: auto;
+  min-height: 0;
+  align-self: start;
+}
+
+.card-grid {
+  align-items: start;
+}
+
+/* Hide description when accordion is closed */
+.card details:not([open]) .card-text {
+  display: none;
+}
+
+/* Let card grow when opened */
+.card details[open] .card-text {
+  display: block;
+}
+
+/* Mobile layout */
+@media screen and (max-width: 480px) {
+  .card-grid {
+    grid-template-columns: 1fr;
+    align-items: start;
+  }
+
+  .card {
+    height: auto;
+    min-height: 0;
+    width: 100%;
+    box-sizing: border-box;
+  }
+}

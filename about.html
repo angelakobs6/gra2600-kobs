@@ -5,7 +5,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>About | Outer Space</title>
+    <title>About | Beyond Earth</title>
 
     <!-- GOOGLE FONTS -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -17,28 +17,31 @@
 
     <!-- JAVASCRIPT -->
     <script src="js/includes.js" defer></script>
-
 </head>
 
 <body>
 
-    <!-- PAGE TOP: filled in from header.html -->
+    <!-- HEADER -->
     <div id="page-top"></div>
 
     <main class="page-main">
 
         <!-- HERO SECTION -->
-
         <div class="hero">
             <img class="hero-image" src="images/hero-home.jpg" alt="View of Earth from space">
-            <h1 class="hero-title">About</h1>
-            <p class="hero-text">Learn about the universe, the world beyond our planet, and the future of space exploration.</p>
+
+            <div class="hero-content">
+                <h1 class="hero-title">About</h1>
+                <p class="hero-text">
+                    Learn about the universe, the world beyond our planet, and the future of space exploration.
+                </p>
+            </div>
         </div>
 
+        <!-- PAGE CONTENT -->
         <div class="wrapper">
 
-            <!-- TEXT BLOCK: introduction -->
-
+            <!-- INTRODUCTION -->
             <section class="text-block">
 
                 <h2 class="section-title">What This Website Is About</h2>
@@ -49,8 +52,7 @@
 
             </section>
 
-            <!-- TEXT BLOCK: featured topics introduction -->
-
+            <!-- FEATURED TOPICS INTRODUCTION -->
             <section class="text-block">
 
                 <h2 class="section-title">What You Can Explore</h2>
@@ -61,16 +63,14 @@
 
             </section>
 
-            <!-- FLEX BLOCK: four featured topics -->
-
+            <!-- FEATURED TOPIC CARDS -->
             <section class="flex-row">
 
                 <!-- PLANETS CARD -->
-
                 <div class="card">
 
-                    <button class="pop-thumb" popovertarget="pop-planets">
-                        <img class="card-image" src="images/placeholder1.jpg" alt="Planets">
+                    <button type="button" class="pop-thumb" popovertarget="pop-planets" aria-label="View planets image">
+                        <img class="card-image" src="images/earth.jpg" alt="Planet Earth">
                     </button>
 
                     <h3 class="card-title">Planets</h3>
@@ -80,17 +80,16 @@
                     </p>
 
                     <div id="pop-planets" class="pop-up" popover>
-                        <img src="images/placeholder1.jpg" alt="Planets">
+                        <img src="images/earth.jpg" alt="Planet Earth">
                     </div>
 
                 </div>
 
                 <!-- STARS CARD -->
-
                 <div class="card">
 
-                    <button class="pop-thumb" popovertarget="pop-stars">
-                        <img class="card-image" src="images/placeholder2.jpg" alt="Stars">
+                    <button type="button" class="pop-thumb" popovertarget="pop-stars" aria-label="View stars image">
+                        <img class="card-image" src="images/star.jpg" alt="Stars in space">
                     </button>
 
                     <h3 class="card-title">Stars</h3>
@@ -100,17 +99,16 @@
                     </p>
 
                     <div id="pop-stars" class="pop-up" popover>
-                        <img src="images/placeholder2.jpg" alt="Stars">
+                        <img src="images/star.jpg" alt="Stars in space">
                     </div>
 
                 </div>
 
                 <!-- LIFE ON OTHER PLANETS CARD -->
-
                 <div class="card">
 
-                    <button class="pop-thumb" popovertarget="pop-life">
-                        <img class="card-image" src="images/placeholder3.jpg" alt="Life on Other Planets">
+                    <button type="button" class="pop-thumb" popovertarget="pop-life" aria-label="View alien image">
+                        <img class="card-image" src="images/alien.jpg" alt="Illustration representing life beyond Earth">
                     </button>
 
                     <h3 class="card-title">Life on Other Planets</h3>
@@ -120,17 +118,16 @@
                     </p>
 
                     <div id="pop-life" class="pop-up" popover>
-                        <img src="images/placeholder3.jpg" alt="Life on Other Planets">
+                        <img src="images/alien.jpg" alt="Illustration representing life beyond Earth">
                     </div>
 
                 </div>
 
                 <!-- FUTURE OF SPACE EXPLORATION CARD -->
-
                 <div class="card">
 
-                    <button class="pop-thumb" popovertarget="pop-future">
-                        <img class="card-image" src="images/placeholder4.jpg" alt="The Future of Space Exploration">
+                    <button type="button" class="pop-thumb" popovertarget="pop-future" aria-label="View rocket launch image">
+                        <img class="card-image" src="images/rocketlaunch.jpg" alt="Rocket launching into space">
                     </button>
 
                     <h3 class="card-title">The Future of Space Exploration</h3>
@@ -140,15 +137,14 @@
                     </p>
 
                     <div id="pop-future" class="pop-up" popover>
-                        <img src="images/placeholder4.jpg" alt="The Future of Space Exploration">
+                        <img src="images/rocketlaunch.jpg" alt="Rocket launching into space">
                     </div>
 
                 </div>
 
             </section>
 
-            <!-- TEXT BLOCK: bottom of about page -->
-
+            <!-- BOTTOM SECTION -->
             <section class="text-block">
 
                 <h2 class="section-title">Start Exploring</h2>
@@ -163,7 +159,7 @@
 
     </main>
 
-    <!-- PAGE BOTTOM: filled in from footer.html -->
+    <!-- FOOTER -->
     <div id="page-bottom"></div>
 
 </body>

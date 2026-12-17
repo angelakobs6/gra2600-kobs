@@ -3,80 +3,111 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <title>Contact Me</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | Beyond Earth</title>
+
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
     <link href="https://fonts.googleapis.com/css2?family=Rokkitt:wght@100..900&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+
     <link rel="stylesheet" href="css/style.css">
     <script src="js/includes.js" defer></script>
-    <style>
-</style>
 </head>
+
 <body>
 
-<!-- PAGE TOP: filled in from header.html -->
 <div id="page-top"></div>
 
 <main class="page-main">
-  <div class="hero">
-    <img class="hero-image" src="images/hero-home.jpg" alt="">
-  <h1 class="hero-title">Contact Me</h1>
-  
 
-  <form action="https://formspree.io/f/xbgogael" method="POST" id="contact-form">
-<p><label for="first-name">First Name</label><input type="text" id="first-name" name="first-name"></p>
-<p><label for="last-name">Last Name</label><input type="text" id="last-name" name="last-name"></p>
-<p><label for="email">Email</label><input type="email" id="email" name="email" required></p>
-<p><label for="phone">Phone</label><input type="tel" id="phone" name="phone" class="phone"></p>
-<p><label for="message">Message</label><textarea id="message" name="message" rows="6" cols="40"></textarea></p>
-<p><button type="submit">Send Message</button></p>
-<p><strong>Preferred method of contact:</strong></p>
+    <!-- HERO SECTION -->
+    <div class="hero">
+        <img class="hero-image" src="images/hero-home.jpg" alt="">
 
-<div class="contact-options">
+        <div class="hero-content">
+            <h1 class="hero-title">Contact Me</h1>
+        </div>
+    </div>
 
-  <label class="radio-option">
-    <input type="radio" name="contact" value="phone">
-    Phone
-  </label>
+    <div class="wrapper">
 
-  <label class="radio-option">
-    <input type="radio" name="contact" value="email">
-    Email
-  </label>
+        <!-- CONTACT FORM -->
+        <section class="text-block">
 
-</div>
+            <h2 class="section-title">Send Me a Message</h2>
 
-</form>
+            <form action="https://formspree.io/f/xbgogael" method="POST" id="contact-form">
 
-</div>
-<div class="wrapper">
-<!-- TEXT BLOCK: heading + paragraph --> 
+                <p>
+                    <label for="first-name">First Name</label>
+                    <input type="text" id="first-name" name="first-name">
+                </p>
 
-<section class="text-block">
-  
-<h2>Contact Information</h2>
-  <p>
-  Thank you for visiting my website! 
-</p>
+                <p>
+                    <label for="last-name">Last Name</label>
+                    <input type="text" id="last-name" name="last-name">
+                </p>
 
-<p><strong>Name:</strong> Angela Kobs</p>
+                <p>
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" required>
+                </p>
 
-<p><strong>Email:</strong> angela.kobs@ctstate.edu</p>
+                <p>
+                    <label for="phone">Phone</label>
+                    <input type="tel" id="phone" name="phone" class="phone">
+                </p>
 
-<p><strong>Location:</strong> New Haven, CT</p>
+                <p>
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" rows="6" cols="40"></textarea>
+                </p>
 
+                <p><strong>Preferred method of contact:</strong></p>
 
-</section>
+                <div class="contact-options">
 
-  </div>
+                    <label class="radio-option">
+                        <input type="radio" name="contact" value="phone">
+                        Phone
+                    </label>
+
+                    <label class="radio-option">
+                        <input type="radio" name="contact" value="email">
+                        Email
+                    </label>
+
+                </div>
+
+                <p>
+                    <button type="submit">Send Message</button>
+                </p>
+
+            </form>
+
+        </section>
+
+        <!-- CONTACT INFORMATION -->
+        <section class="text-block">
+
+            <h2 class="section-title">Contact Information</h2>
+
+            <p>Thank you for visiting my website!</p>
+
+            <p><strong>Name:</strong> Angela Kobs</p>
+
+            <p><strong>Email:</strong> angela.kobs@ctstate.edu</p>
+
+            <p><strong>Location:</strong> New Haven, CT</p>
+
+        </section>
+
+    </div>
+
 </main>
 
-
-
-
-<!-- PAGE BOTTOM: filled in from footer.html -->
 <div id="page-bottom"></div>
-
 
 </body>
 </html>
